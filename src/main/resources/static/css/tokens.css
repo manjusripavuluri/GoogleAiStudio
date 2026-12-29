@@ -1,0 +1,71 @@
+/* Design tokens for CookingSite AI */
+:root {
+  /* Palette — warm kitchen parchment & terracotta */
+  --color-bg-canvas: #faf7f2;
+  --color-bg-surface: #ffffff;
+  --color-bg-sidebar: #f2ece2;
+  --color-bg-subtle: #ece4d8;
+  --color-bg-user-bubble: #fdf1eb;
+  --color-bg-code: #231f1b;
+
+  --color-text-primary: #26201a;
+  --color-text-secondary: #5c5247;
+  --color-text-muted: #766b5f;
+  --color-text-inverse: #fffaf5;
+
+  --color-border: #dfd6c7;
+  --color-border-strong: #c9bca7;
+
+  --color-accent: #c25934;
+  --color-accent-hover: #a54827;
+  --color-accent-soft: #f7dfd5;
+
+  --color-success: #2c6e49;
+  --color-success-bg: #e8f3ec;
+  --color-success-border: #b8dac5;
+
+  --color-warning: #9a6200;
+  --color-warning-bg: #fdf3dc;
+  --color-warning-border: #ebd094;
+
+  --color-danger: #a62c2b;
+  --color-danger-bg: #fdecec;
+  --color-danger-border: #ebc0bf;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.95rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.45rem;
+
+  --line-tight: 1.25;
+  --line-normal: 1.5;
+  --line-relaxed: 1.65;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Shape & elevation */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(38, 32, 26, 0.06);
+  --shadow-md: 0 4px 14px rgba(38, 32, 26, 0.08);
+
+  /* Layout metrics */
+  --sidebar-width: 17.5rem;
+  --content-max-width: 52rem;
+}

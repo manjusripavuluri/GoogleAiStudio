@@ -1,0 +1,58 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '4.2.1'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.CookingSite'
+version = '0.0.1-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(22)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+ext {
+    set('springAiVersion', '2.1.1')
+}
+
+dependencies {
+    // Web
+    implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+
+    // Spring AI OpenAI starter (used with Gemini's OpenAI-compatible endpoint)
+    implementation 'org.springframework.ai:spring-ai-starter-model-openai'
+
+    // Health check endpoint
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+
+    // JSR-380 input validation (@NotBlank, @Size)
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+
+    // Hot reload during development
+    developmentOnly 'org.springframework.boot:spring-boot-devtools'
+
+    // Reads @ConfigurationProperties classes at build time
+    annotationProcessor 'org.springframework.boot:spring-boot-configuration-processor'
+
+    // Test
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    // @WebMvcTest lives in its own starter in Spring Boot 4
+    testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+dependencyManagement {
+    imports {
+        mavenBom "org.springframework.ai:spring-ai-bom:${springAiVersion}"
+    }
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}

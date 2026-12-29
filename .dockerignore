@@ -1,0 +1,16 @@
+.git
+.gitignore
+.gitattributes
+.gradle
+build
+bin
+out
+.idea
+.vscode
+.kiro
+HELP.md
+*.md
+.env
+.env.*
+!.env.example
+*.log
